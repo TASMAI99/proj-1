@@ -2,7 +2,7 @@ import { Schema, model } from "mongoose";
 
 
 const taskSchema = new Schema({
-    titile:{type: String, required: true, trim: true},
+    title:{type: String, required: true, trim: true},
     description: {type: String, trim: true},
     status: {type: String,
         enum: ['pending', 'in progress', 'done']},

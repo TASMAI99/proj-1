@@ -2,6 +2,8 @@ import express from "express";
 import cors from "cors";
 import { config } from "dotenv";
 import connectDB from "./config/db.js";
+import authRoutes from "./routes/authRoutes.js";
+import taskRoutes from "./routes/taskRoutes.js"
 
 config();
 connectDB()
@@ -13,8 +15,8 @@ app.use(express.json())
 
 //routes
 app.use("/api/auth", authRoutes)
-app.use("/api/users", userRoutes)
-app.use("/api/items", itemRoutes)
+app.use("/api/tasks", taskRoutes)
+// app.use("/api/items", itemRoutes)
 
 
 const PORT = process.env.PORT || 9000;

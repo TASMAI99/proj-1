@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import mongoose from 'mongoose';
 
-export async function connectDB(){
+async function connectDB(){
     try {
     await mongoose.connect(process.env.MONGODB_URI);
     console.log('Connected to MongoDB via Mongoose!');
@@ -11,4 +11,4 @@ export async function connectDB(){
   }
 }
 
-// export default connectDB;
+export default connectDB;
